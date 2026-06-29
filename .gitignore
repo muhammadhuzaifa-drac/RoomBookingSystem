@@ -1,0 +1,17 @@
+# Compile artifacts
+*.o
+*.exe
+booking_system
+
+# Local database / data files
+bookings.txt
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
